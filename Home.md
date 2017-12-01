@@ -7,3 +7,6 @@ https://fifthelephant.talkfunnel.com/2017/62-apache-atlas-introduction-need-for-
 install atlas
 
 git clone https://github.com/apache/incubator-atlas.git
+
+followed this link to install atlas
+https://ayubpathan.wordpress.com/2016/07/30/howto-build-install-apache-atlas/
